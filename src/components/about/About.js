@@ -78,7 +78,7 @@ function About({ yearsOfExperience }) {
                                 Freelance: <span>Available</span>
                             </h4>
                             <a
-                                href={require("../../assets/img/CVMoldovanuDenis.pdf")}
+                                href={require("../../assets/img/Denis_Moldovanu_CV.pdf")}
                                 download="Resume.pdf"
                                 className="btn"
                             >
