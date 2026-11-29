@@ -42,19 +42,19 @@ const Skills = () => {
     const leftSkills = [
         { label: "HTML5", percent: 100 },
         { label: "CSS3", percent: 100 },
-        { label: "JavaScript", percent: 90 },
-        { label: "WCAG", percent: 90 },
-        { label: "TypeScript", percent: 70 },
-        { label: "GSAP Animations", percent: 70 }
+        { label: "JavaScript", percent: 100 },
+        { label: "WCAG", percent: 100 },
+        { label: "TypeScript", percent: 100 },
+        { label: "GSAP Animations", percent: 100 }
     ];
 
     const rightSkills = [
-        { label: "jQuery", percent: 90 },
-        { label: "Bootstrap", percent: 90 },
-        { label: "React", percent: 80 },
-        { label: "Squarespace", percent: 70 },
-        { label: "Tailwind CSS", percent: 90 },
-        { label: "Dynamics 365 Business Central", percent: 60 }
+        { label: "jQuery", percent: 100 },
+        { label: "Bootstrap", percent: 100 },
+        { label: "React", percent: 100 },
+        { label: "Sanity", percent: 100 },
+        { label: "Tailwind CSS", percent: 100 },
+        { label: " Next.js", percent: 100 }
     ];
 
     return (
