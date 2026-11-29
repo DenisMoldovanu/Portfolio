@@ -79,9 +79,6 @@ function Hero({ yearsOfExperience }) {
                     </div>
                 </div>
             </div>
-            <div className="img-box">
-                <img src={hero} alt="Denis" />
-            </div>
         </div>
     );
 }
