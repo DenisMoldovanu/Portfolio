@@ -47,17 +47,6 @@ function Hero({ yearsOfExperience }) {
                         <div className="info-item">
                             <div className="detail">
                                 <a
-                                    href="https://instagram.com/denismoldovannuu?igshid=YTQwZjQ0NmI0OA%3D%3D&utm_source=qr"
-                                    target="blank"
-                                >
-                                    <FontAwesomeIcon icon={faSquareInstagram} />
-                                </a>
-                            </div>
-                        </div>
-
-                        <div className="info-item">
-                            <div className="detail">
-                                <a
                                     href="mailto:deniscreativsoft@gmail.com"
                                     target="blank"
                                 >
