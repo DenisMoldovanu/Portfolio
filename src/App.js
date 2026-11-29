@@ -11,7 +11,7 @@ import AOS from "aos";
 import "aos/dist/aos.css";
 
 function App() {
-    const [yearsOfExperience, setYearsOfExperience] = useState(3);
+    const [yearsOfExperience, setYearsOfExperience] = useState(5);
     useEffect(() => {
         const intervalId = setInterval(() => {
             setYearsOfExperience((prevExperience) => prevExperience + 1);
