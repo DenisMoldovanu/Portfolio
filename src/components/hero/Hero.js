@@ -21,11 +21,11 @@ function Hero({ yearsOfExperience }) {
                     <TypeAnimation
                         sequence={[
                             // Same substring at the start will only be typed out once, initially
-                            "Frontend Developer",
+                            "Software Developer",
                             1000, // wait 1s before replacing "Mice" with "Hamsters"
                             "",
                             500,
-                            "Frontend Developer",
+                            "Software Developer",
                             1000,
                             "",
                             500,
