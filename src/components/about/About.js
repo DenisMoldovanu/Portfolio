@@ -52,13 +52,13 @@ function About({ yearsOfExperience }) {
                     </div>
                 </div>
                 <div data-aos="fade-left" className="content">
-                    <h2>My Name Is Denis</h2>
-                    <p>
-                        Front-End Developer with{" "}
-                        {yearsOfExperience}+ years of experience building responsive,
-                        user-friendly websites and web applications. Skilled in React, JavaScript (ES6+), Tailwind CSS, and modern UI frameworks.
-                        Delivered 30+ projects for global clients across e-commerce, SaaS, and corporate sectors.
-                        Passionate about clean code, performance optimization, and accessibility (WCAG). Available for full-time remote work.
+                    <h2>I am Denis</h2>
+                    <p>         
+                        Software Developer with{" "} {yearsOfExperience}+ years of professional experience, primarily focused on front-end development and building responsive web applications. 
+                        Experienced with React, Next.js, JavaScript, and TypeScript, as well as professional mobile application development for iOS and Android using 
+                        React Native. Have also used Prisma and PostgreSQL in professional projects. Contributed to 30+ projects across e-commerce, SaaS, and 
+                        corporate sectors. Familiar with Sanity and Vercel, and use Cursor AI in my daily development workflow. Focused on clean code, accessibility, 
+                        performance, and reliable user interfaces. Available for full-time remote work.
                     </p>
                     <div className="about-info">
                         <div className="info hidden-xd">
