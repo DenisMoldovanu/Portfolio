@@ -1,9 +1,7 @@
 import "./style.scss";
 import { TypeAnimation } from "react-type-animation";
-import hero from "../../assets/img/profile4.png";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import {
-    faSquareInstagram,
     faLinkedin,
     faGithub,
 } from "@fortawesome/free-brands-svg-icons";
