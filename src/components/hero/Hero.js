@@ -12,41 +12,63 @@ function Hero({ yearsOfExperience }) {
     return (
         <div className="hero" id="home">
             <img className="imgbackground" src={background} alt="" />
+            <div className="hero-overlay" aria-hidden="true" />
             <div className="content">
-                <h2>Hi There!</h2>
+                <p className="eyebrow">Open to full-time remote</p>
+                <h2>Denis Moldovanu</h2>
                 <h1>
-                    I Am a
+                    Software Developer
                     <TypeAnimation
                         sequence={[
-                            // Same substring at the start will only be typed out once, initially
-                            "Software Developer",
-                            1000, // wait 1s before replacing "Mice" with "Hamsters"
-                            "",
-                            500,
-                            "Software Developer",
-                            1000,
-                            "",
-                            500,
+                            "Web Applications",
+                            1200,
+                            "React & Next.js",
+                            1200,
+                            "React Native",
+                            1200,
                         ]}
                         wrapper="span"
                         speed={40}
-                        style={{ fontSize: "1em", display: "inline-block" }}
+                        style={{
+                            fontSize: "0.55em",
+                            display: "block",
+                            marginLeft: 0,
+                            marginTop: 6,
+                            fontWeight: 500,
+                        }}
                         omitDeletionAnimation={true}
                         repeat={Infinity}
                     />
                 </h1>
                 <p>
-                    Experienced Creative Developer with over {yearsOfExperience}{" "}
-                    years of expertise in delivering impactful web solutions for
-                    diverse organizations.
+                    Building responsive web and mobile experiences with{" "}
+                    {yearsOfExperience}+ years of professional focus on React,
+                    Next.js, and clean, accessible interfaces.
                 </p>
+                <div className="hero-actions">
+                    <a
+                        className="btn-primary"
+                        href={require("../../assets/img/Denis_Moldovanu_CV.pdf")}
+                        download="Denis_Moldovanu_CV.pdf"
+                    >
+                        Download CV
+                    </a>
+                    <a
+                        className="btn-secondary"
+                        href="mailto:denismoldovanu8@gmail.com"
+                    >
+                        Contact me
+                    </a>
+                </div>
                 <div className="contact-section">
                     <div className="contact-info">
                         <div className="info-item">
                             <div className="detail">
                                 <a
-                                    href="mailto:deniscreativsoft@gmail.com"
-                                    target="blank"
+                                    href="mailto:denismoldovanu8@gmail.com"
+                                    target="_blank"
+                                    rel="noreferrer"
+                                    aria-label="Email"
                                 >
                                     <FontAwesomeIcon icon={faEnvelope} />
                                 </a>
@@ -56,8 +78,10 @@ function Hero({ yearsOfExperience }) {
                         <div className="info-item">
                             <div className="detail">
                                 <a
-                                    href="https://uk.linkedin.com/in/denis-moldovanu-7a3ab520b"
-                                    target="blank"
+                                    href="https://www.linkedin.com/in/denis-moldovanu-7a3ab520b/"
+                                    target="_blank"
+                                    rel="noreferrer"
+                                    aria-label="LinkedIn"
                                 >
                                     <FontAwesomeIcon icon={faLinkedin} />
                                 </a>
@@ -68,7 +92,9 @@ function Hero({ yearsOfExperience }) {
                             <div className="detail">
                                 <a
                                     href="https://github.com/DenisMoldovanu"
-                                    target="blank"
+                                    target="_blank"
+                                    rel="noreferrer"
+                                    aria-label="GitHub"
                                 >
                                     <FontAwesomeIcon icon={faGithub} />
                                 </a>

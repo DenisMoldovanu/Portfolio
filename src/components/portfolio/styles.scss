@@ -87,22 +87,36 @@
 				.content{
 					content: '';
 					position: absolute;
-					padding-top: 20px;
+					padding: 16px 14px 12px;
 					top: 100%;
 					left: 0;
-					height: 80%;
+					height: 100%;
 					width: 100%;
-					background-color: rgba(0, 0, 0, 0.8);
+					background-color: rgba(0, 0, 0, 0.88);
 					display: flex;
 					align-items: center;
+					justify-content: center;
 					flex-direction: column;
+					text-align: center;
 					transition: all 0.3s linear;
 					h4{
-						font-size: 24px;
+						font-size: 20px;
 						font-weight: 600;
 						text-transform: capitalize;
-						margin-bottom: 10px;
+						margin-bottom: 8px;
 						color: $white;
+					}
+					.project-description{
+						font-size: 13px;
+						line-height: 1.35;
+						color: $lightGrey;
+						margin: 0 0 6px;
+						max-width: 90%;
+					}
+					.project-stack{
+						font-size: 12px;
+						color: $blueDark;
+						margin-bottom: 10px;
 					}
 					a{
 						color: $lightGrey;
@@ -120,7 +134,7 @@
 				&:hover{
 					cursor: pointer;
 					.content{
-						top:60%;
+						top: 0;
 						transition: all 0.3s linear;
 					}
 				}

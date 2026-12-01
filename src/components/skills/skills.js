@@ -30,7 +30,7 @@ const SkillBox = ({ label, percent }) => {
                 <span
                     style={{
                         width: inView ? `${percent}%` : "0%",
-                        transition: "width 1.5s ease-in-out"
+                        transition: "width 1.5s ease-in-out",
                     }}
                 ></span>
             </div>
@@ -40,21 +40,21 @@ const SkillBox = ({ label, percent }) => {
 
 const Skills = () => {
     const leftSkills = [
-        { label: "HTML5", percent: 100 },
-        { label: "CSS3", percent: 100 },
-        { label: "JavaScript", percent: 100 },
-        { label: "WCAG", percent: 100 },
-        { label: "TypeScript", percent: 100 },
-        { label: "GSAP Animations", percent: 100 }
+        { label: "HTML5 / CSS3", percent: 95 },
+        { label: "JavaScript", percent: 92 },
+        { label: "React", percent: 90 },
+        { label: "TypeScript", percent: 82 },
+        { label: "Next.js", percent: 80 },
+        { label: "WCAG / Accessibility", percent: 88 },
     ];
 
     const rightSkills = [
-        { label: "jQuery", percent: 100 },
-        { label: "Bootstrap", percent: 100 },
-        { label: "React", percent: 100 },
-        { label: "Sanity", percent: 100 },
-        { label: "Tailwind CSS", percent: 100 },
-        { label: " Next.js", percent: 100 }
+        { label: "Tailwind CSS / SCSS", percent: 88 },
+        { label: "Bootstrap", percent: 85 },
+        { label: "React Native", percent: 75 },
+        { label: "Prisma / PostgreSQL", percent: 70 },
+        { label: "Sanity / Vercel", percent: 78 },
+        { label: "GSAP Animations", percent: 72 },
     ];
 
     return (
@@ -67,9 +67,9 @@ const Skills = () => {
 
             <div className="skills">
                 <div className="skill-item item1">
-                    {leftSkills.map((skill, index) => (
+                    {leftSkills.map((skill) => (
                         <SkillBox
-                            key={index}
+                            key={skill.label}
                             label={skill.label}
                             percent={skill.percent}
                         />
@@ -77,9 +77,9 @@ const Skills = () => {
                 </div>
 
                 <div className="skill-item item2">
-                    {rightSkills.map((skill, index) => (
+                    {rightSkills.map((skill) => (
                         <SkillBox
-                            key={index}
+                            key={skill.label}
                             label={skill.label}
                             percent={skill.percent}
                         />

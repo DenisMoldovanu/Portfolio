@@ -1,50 +1,33 @@
-import React, { useEffect, useState } from "react";
+import React from "react";
 import { FontAwesomeIcon } from "@fortawesome/react-fontawesome";
 import { faDownload } from "@fortawesome/free-solid-svg-icons";
 import "./style.scss";
 import photo from "../../assets/img/profile3.JPG";
-// Import your Skills component
 import Skills from "../skills/skills";
 
 function About({ yearsOfExperience }) {
-    const [birthdate] = useState(new Date("1994-08-20")); // Change this to the birthdate you want
-    const [currentYear] = useState(new Date().getFullYear());
-    const [age, setAge] = useState(0);
-
-    useEffect(() => {
-        const calculateAge = () => {
-            const birthYear = birthdate.getFullYear();
-            const age = currentYear - birthYear;
-            setAge(age);
-        };
-        calculateAge();
-    }, [birthdate, currentYear]);
-
     return (
         <div className="about-section" id="about">
             <div className="box-container">
                 <div className="img-box">
-                    <img data-aos="fade-right" src={photo} alt="" />
+                    <img data-aos="fade-right" src={photo} alt="Denis Moldovanu" />
                     <div className="info hidden-xm">
                         <h4>
-                            Age: <span>{age}</span>
+                            Role: <span>Software Developer</span>
                         </h4>
                         <h4>
-                            Gender: <span>Male</span>
+                            Focus: <span>Web &amp; Mobile</span>
                         </h4>
                         <h4>
-                            Language:
-                            <span>Romanian, Russian, English</span>
+                            Languages:
+                            <span>English C1, Romanian, Russian</span>
                         </h4>
                         <h4>
-                            Work: <span>Front-End developer</span>
-                        </h4>
-                        <h4>
-                            Freelance: <span>Available</span>
+                            Availability: <span>Full-time remote</span>
                         </h4>
                         <a
-                            href={require("../../assets/img/CVMoldovanuDenis.pdf")}
-                            download="resume.pdf"
+                            href={require("../../assets/img/Denis_Moldovanu_CV.pdf")}
+                            download="Denis_Moldovanu_CV.pdf"
                             className="btn"
                         >
                             Download CV <FontAwesomeIcon icon={faDownload} />
@@ -52,34 +35,39 @@ function About({ yearsOfExperience }) {
                     </div>
                 </div>
                 <div data-aos="fade-left" className="content">
-                    <h2>I am Denis</h2>
-                    <p>         
-                        Software Developer with{" "} {yearsOfExperience}+ years of professional experience, primarily focused on front-end development and building responsive web applications. 
-                        Experienced with React, Next.js, JavaScript, and TypeScript, as well as professional mobile application development for iOS and Android using 
-                        React Native. Have also used Prisma and PostgreSQL in professional projects. Contributed to 30+ projects across e-commerce, SaaS, and 
-                        corporate sectors. Familiar with Sanity and Vercel, and use Cursor AI in my daily development workflow. Focused on clean code, accessibility, 
-                        performance, and reliable user interfaces. Available for full-time remote work.
+                    <h2>About me</h2>
+                    <p>
+                        Software Developer with {yearsOfExperience}+ years of
+                        professional experience, primarily focused on front-end
+                        development and building responsive web applications.
+                        Experienced with React, Next.js, JavaScript, and
+                        TypeScript, plus professional mobile work for iOS and
+                        Android with React Native. Used Prisma and PostgreSQL
+                        on professional projects. Contributed to 30+ projects
+                        across e-commerce, SaaS, and corporate sectors. Daily
+                        workflow includes Sanity, Vercel, and Cursor AI.
+                        Focused on clean code, accessibility, performance, and
+                        reliable user interfaces. Open to full-time remote
+                        roles.
                     </p>
                     <div className="about-info">
                         <div className="info hidden-xd">
                             <h4>
-                                Age: <span>{age}</span>
+                                Role: <span>Software Developer</span>
                             </h4>
                             <h4>
-                                Gender: <span>Male</span>
+                                Focus: <span>Web &amp; Mobile</span>
                             </h4>
                             <h4>
-                                Language:<span>Romanian, Russian, English</span>
+                                Languages:
+                                <span>English C1, Romanian, Russian</span>
                             </h4>
                             <h4>
-                                Work: <span>Front-End developer</span>
-                            </h4>
-                            <h4>
-                                Freelance: <span>Available</span>
+                                Availability: <span>Full-time remote</span>
                             </h4>
                             <a
                                 href={require("../../assets/img/Denis_Moldovanu_CV.pdf")}
-                                download="Resume.pdf"
+                                download="Denis_Moldovanu_CV.pdf"
                                 className="btn"
                             >
                                 Download CV{" "}
@@ -88,31 +76,23 @@ function About({ yearsOfExperience }) {
                         </div>
                         <div className="counting">
                             <div className="box">
-                                <h1 className="count" data-count="4">
-                                    {yearsOfExperience}+
-                                </h1>
-                                <h3>Years Of Experience</h3>
+                                <h1 className="count">{yearsOfExperience}+</h1>
+                                <h3>Years of experience</h3>
                             </div>
 
                             <div className="box">
-                                <h1 className="count" data-count="100">
-                                    30+
-                                </h1>
-                                <h3>projects completed</h3>
+                                <h1 className="count">30+</h1>
+                                <h3>Projects completed</h3>
                             </div>
 
                             <div className="box">
-                                <h1 className="count" data-count="80">
-                                    20+
-                                </h1>
-                                <h3>happy clients</h3>
+                                <h1 className="count">10+</h1>
+                                <h3>Client projects</h3>
                             </div>
 
                             <div className="box">
-                                <h1 className="count" data-count="20">
-                                    12+
-                                </h1>
-                                <h3>Technologies and Stacks </h3>
+                                <h1 className="count">12+</h1>
+                                <h3>Technologies</h3>
                             </div>
                         </div>
                     </div>

@@ -10,7 +10,7 @@ function Qualification() {
         <div className="qualification-section" id="qualification">
             <div className="heading">
                 <h2 data-aos="fade-up">
-                    My <span>Qualification</span>
+                    My <span>Experience</span>
                 </h2>
             </div>
 
@@ -21,7 +21,7 @@ function Qualification() {
                             <FontAwesomeIcon icon={faGraduationCap} />
                         </div>
                         <div className="content">
-                            <span>2010 - 2013</span>
+                            <span>2010 – 2013</span>
                             <h3>
                                 High School Diploma <br />
                                 Elena Alistar Theoretical Lyceum of Arts
@@ -39,16 +39,16 @@ function Qualification() {
                             <FontAwesomeIcon icon={faGraduationCap} />
                         </div>
                         <div className="content">
-                            <span>2013 - 2016</span>
+                            <span>2013 – 2016</span>
                             <h3>
-                                BSc (Hons) Business and Administration <br />{" "}
+                                BSc (Hons) Business and Administration <br />
                                 State University of Moldova
                             </h3>
                             <p>
-                                Gain a strong foundation in business principles
-                                and administration practices, preparing them for
-                                diverse career opportunities in the dynamic
-                                world of business.
+                                Built a foundation in business principles and
+                                administration that supports clear
+                                communication with stakeholders and product
+                                teams.
                             </p>
                         </div>
                     </div>
@@ -58,18 +58,15 @@ function Qualification() {
                             <FontAwesomeIcon icon={faGraduationCap} />
                         </div>
                         <div className="content">
-                            <span>2017 - 2018</span>
+                            <span>2017 – 2018</span>
                             <h3>
                                 Web Development Course <br />
                                 Udemy
                             </h3>
                             <p>
-                                This Udemy course offers comprehensive training
-                                in web development, covering HTML, CSS,
-                                JavaScript, and more. Learn how to create
-                                dynamic, interactive websites and gain essential
-                                skills for a successful career in web
-                                development.
+                                Hands-on training in HTML, CSS, JavaScript, and
+                                modern front-end workflows that launched a
+                                career in web development.
                             </p>
                         </div>
                     </div>
@@ -81,54 +78,58 @@ function Qualification() {
                             <FontAwesomeIcon icon={faBriefcase} />
                         </div>
                         <div className="content">
-                            <span>2020 - 2021</span>
-                            <h3>
-                                Intership Front-End Developer <br />
-                                It System
-                            </h3>
-                            <p>
-                                As a front-end developer intern at IT System, I
-                                was thrilled to be part of a dynamic team
-                                working on cutting-edge web development
-                                projects.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div className="experience-item">
-                        <div className="icon-block">
-                            <FontAwesomeIcon icon={faBriefcase} />
-                        </div>
-                        <div className="content">
-                            <span>2020 - Current</span>
-                            <h3>
-                                Freelance - Web Developer <br />
-                                Upwork
-                            </h3>
-                            <p>
-                                I'm a freelance web developer on Upwork,
-                                passionate about crafting digital experiences.
-                                With a keen eye for design and expertise in
-                                HTML, CSS, and JavaScript.
-                            </p>
-                        </div>
-                    </div>
-
-                    <div className="experience-item">
-                        <div className="icon-block">
-                            <FontAwesomeIcon icon={faBriefcase} />
-                        </div>
-                        <div className="content">
-                            <span>2021 - Curent</span>
+                            <span>Apr 2021 – Present</span>
                             <h3>
                                 Front-End Developer <br />
                                 CreativSoft
                             </h3>
                             <p>
-                                I collaborate with a dynamic team to turn ideas
-                                into visually stunning and functional web
-                                solutions, making the digital world a more
-                                visually appealing place, one website at a time.
+                                Build and maintain responsive web apps from
+                                design to production with React, Next.js,
+                                TypeScript, and Tailwind. Ship reusable UI that
+                                cut development time by ~20%. Contribute to
+                                React Native, Prisma, and PostgreSQL work;
+                                support A/B tests and WCAG-minded UI across
+                                devices.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div className="experience-item">
+                        <div className="icon-block">
+                            <FontAwesomeIcon icon={faBriefcase} />
+                        </div>
+                        <div className="content">
+                            <span>Ongoing</span>
+                            <h3>
+                                Front-End Developer (Freelance) <br />
+                                Upwork
+                            </h3>
+                            <p>
+                                Delivered 10+ client projects including
+                                e-commerce sites, corporate websites, and
+                                landing pages — layouts, responsive interfaces,
+                                and front-end updates end to end.
+                            </p>
+                        </div>
+                    </div>
+
+                    <div className="experience-item">
+                        <div className="icon-block">
+                            <FontAwesomeIcon icon={faBriefcase} />
+                        </div>
+                        <div className="content">
+                            <span>Feb 2020 – Apr 2021</span>
+                            <h3>
+                                Front-End Developer <br />
+                                IT System
+                            </h3>
+                            <p>
+                                Built website UI with HTML, CSS, JavaScript, and
+                                jQuery. Created responsive desktop/mobile
+                                layouts, supported WCAG requirements, and
+                                maintained client sites on Squarespace and
+                                WordPress.
                             </p>
                         </div>
                     </div>

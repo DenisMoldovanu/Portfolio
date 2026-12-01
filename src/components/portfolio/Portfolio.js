@@ -19,7 +19,7 @@ function Portfolio() {
         <div className="portfolio-section" id="portfolio">
             <div className="heading">
                 <h2 data-aos="fade-up">
-                    My <span>Portfolio</span>
+                    Selected <span>Work</span>
                 </h2>
             </div>
 
@@ -42,24 +42,34 @@ function Portfolio() {
 
                 <div className="box-container">
                     {filteredProjects.map((project) => (
-                        <div data-aos="zoom-in"
+                        <div
+                            data-aos="zoom-in"
                             key={project.id}
-                            className={`portfolio-item image ${project.category.toLowerCase()}`}
+                            className={`portfolio-item image ${project.category
+                                .toLowerCase()
+                                .replace(/\//g, "-")}`}
                         >
                             <img
                                 src={require(`../../assets/img/portfolio-${project.id}.png`)}
-                                alt="Portfolio"
+                                alt={project.title}
                             />
                             <div className="content">
                                 <h4>{project.title}</h4>
+                                <p className="project-description">
+                                    {project.description}
+                                </p>
+                                <span className="project-stack">
+                                    {project.stack}
+                                </span>
                                 <a
                                     data-effect="mfp-newspaper"
                                     href={project.link}
-                                    target="blank"
+                                    target="_blank"
+                                    rel="noreferrer"
                                     className="view-btn"
                                 >
                                     <FontAwesomeIcon icon={faEye} />
-                                    Go To Website
+                                    View project
                                 </a>
                             </div>
                         </div>
